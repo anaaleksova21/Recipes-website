@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!--Icons from directory ""-->
+<svg xmlns:sketch="http://www.bohemiancoding.com/sketch/ns" xmlns:xlink="http://www.w3.org/1999/xlink" height="19" width="16" version="1.1" viewBox="0 0 16 19" id="level" y="39">
+<title>Group</title><desc>Created with Sketch.</desc>
+<g id="level-Page-1" fill-rule="evenodd" sketch:type="MSPage" fill="none">
+<g id="level-Day-009---Recipe-Card" transform="translate(-300 -341)" sketch:type="MSArtboardGroup">
+<g id="level-Player" transform="translate(125 60)" sketch:type="MSLayerGroup">
+<g id="level-Begginer-level-+-Group" sketch:type="MSShapeGroup" transform="translate(175 280)">
+<g id="level-Group" transform="translate(0 1)">
+<path id="level-Shape" fill="#D5D5D5" d="m15.932 16.55c0 0.992-0.802 1.792-1.791 1.792s-1.792-0.8-1.792-1.791v-14.549c0-0.9903 0.803-1.7935 1.792-1.7935 0.989-0.00004 1.791 0.8032 1.791 1.7927v14.549z"/>
+<path id="level-Shape" fill="#ff00b3" d="m3.7041 16.55c0 0.992-0.8053 1.792-1.7941 1.792-0.98849 0-1.7896-0.8-1.7896-1.792l-0.00005-3.468c0-0.99 0.80116-1.793 1.7896-1.793 0.9888 0 1.7941 0.804 1.7941 1.793v3.468z"/>
+<path id="level-Shape" fill="#ff00b3" d="m9.3841 16.55c0 0.992-0.8067 1.792-1.7982 1.792-0.9886 0-1.7888-0.799-1.7888-1.791v-8.7302c0-0.9897 0.7991-1.7897 1.7881-1.7897 0.9934 0 1.798 0.8 1.798 1.7897l0.0009 8.7292z"/></g></g></g></g></g></svg>
